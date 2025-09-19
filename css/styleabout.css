@@ -1,0 +1,149 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(../imag/photo1\ \(4\).jpeg);
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+    color: var(--text);
+     height: 100vh;
+     width: 100%;
+     backdrop-filter: blur(7px);
+   margin: auto;     
+    }
+div h1{
+   padding: 2;
+   font-family:serif;
+   font-size: 50px;
+   display: flex;
+   justify-content: center;
+   
+}
+.search input{
+padding: 5px 10px;
+font-size: 10px;
+border: 1px solid #ccc;
+outline: none;
+transition: 0.3s;
+position: relative}
+header h1{
+   padding: 2;
+   font-family:serif;
+   font-size: 50px;
+   display: flex;
+   justify-content: center;
+}
+main p,h3, ul,h2{
+   text-align: center;
+   font-size: 30px;
+   font-family: sans-serif;
+}
+.section{
+   background-color:rgb(243, 246, 248);
+   padding:1%;
+   margin:auto;
+
+
+
+}
+.ul{
+   background-color: #000106;
+   margin: 0%;
+   padding: 0%;
+
+}
+.container { 
+   width:90%;
+     margin:10 ;
+      padding:25px;
+      display: flex;
+      justify-content: center;
+      
+    }
+
+header { 
+   padding: 20px;
+    font-size: 33px;
+    margin: 0%;
+    display: flex;
+    position: relative;
+    height: 100px;
+}
+header h1 { 
+  font-size: 4rem;
+   color:white;
+   display: flex;
+   width: 100px;
+   padding: 80px;
+   }
+header nav a { 
+  color: white;
+   margin-left: 1rem; 
+   text-decoration: none;
+   width: 10px;
+; }
+header nav a:hover{
+   color:rgb(10, 19, 143);
+}
+
+ .about {
+    padding: 50px 20px;
+    background-color: #f8f8f8;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+  }
+
+  .about .container {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .about h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .about h3 {
+    font-size: 1.5rem;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #222;
+  }
+
+  .about p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+  }
+
+  .about ul {
+    list-style-type: disc;
+    padding-left: 20px;
+  }
+
+  .about ul li {
+    margin-bottom: 10px;
+    font-size: 1rem;
+  }
+  @media (max-width: 768px) {
+  header h1 {
+    font-size: 36px;
+  }
+
+  header nav a {
+    display: block;
+    margin: 8px 0;
+  }
+
+  table {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .about-preview {
+    padding: 20px;
+    margin: 20px;
+  }
+}
